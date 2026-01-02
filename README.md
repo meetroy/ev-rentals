@@ -1,31 +1,12 @@
-# Hi there, I'm Meet Roy 👋
-### Senior Flutter Developer | 3+ Years of Experience
+# HUM – EV Rentals Marketplace 🔋
+*A comprehensive 3-module ecosystem for the electric vehicle rental market.*
 
-I specialize in architecting secure, real-time, and location-aware mobile ecosystems. With a focus on **Clean Architecture** and **high-security integrations**, I transform complex business requirements into scalable cross-platform solutions.
+## 🌟 Key Engineering Achievements
+- **Persistent Tracking:** Engineered a background service for **live location tracking** that remains active even if the application is killed by the OS.
+- **Automated KYC:** Integrated **Cashfree Verification Suite** to automate identity verification (DL & Aadhaar), reducing onboarding friction.
+- **Geospatial Visualization:** Implemented full-day route history using **Polyline** for partner-side monitoring.
 
----
-
-### 🛠 Technical Expertise
-- **Frameworks:** Flutter SDK (Expert), Dart (Advanced), Native Method Channels.
-- **Architecture:** Clean Architecture, MVVM, MVC, BLoC, Provider, GetX.
-- **Security:** AES Encryption (DRM-level), Cashfree KYC, Biometric Auth.
-- **Real-time & Maps:** Firebase (Realtime DB/Firestore/FCM), Google Maps API, Background Tracking.
-
----
-
-### 🚀 Featured Engineering Projects
-
-#### 🔋 [HUM – EV Rentals Marketplace](https://github.com/meetroy17166/hum-ev-rentals)
-* **Highlights:** Background location tracking (persistent after app termination), KYC automation via Cashfree.
-* **Tech:** Flutter, Firebase, Polyline Mapping, Easebuzz.
-
-#### 🎓 [Super Class – EdTech LMS](https://github.com/meetroy17166/super-class)
-* **Highlights:** End-to-end AES encryption for video/PDF content with in-app decryption.
-* **Tech:** Flutter, Razorpay, FCM, Real-time Polls.
-
----
-
-### 📫 Connect with Me
-- 💼 [LinkedIn](https://www.linkedin.com/in/meet-roy-86276617b)
-- 📧 meetroy17166@gmail.com
-- 📍 Surat, India | Available for Global Remote Opportunities
+## 🏗 Architecture & Tech Stack
+- **Architecture:** MVVM with Provider for scalable state management.
+- **Backend:** Firebase (Firestore for data, FCM for real-time notifications).
+- **Payment Gateway:** Easebuzz for secure booking and security deposits.
